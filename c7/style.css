@@ -41,6 +41,19 @@ button:hover {
   background-color: #ddd;
 }
 
+label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+input {
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  border: 1px solid #777;
+  font: inherit;
+}
+
 .voved {
   color: #555;
 }
@@ -50,4 +63,8 @@ button:hover {
   border-left: 4px solid #283366;
   padding: 10px;
   font-weight: bold;
+}
+
+.hide {
+  display: none;
 }

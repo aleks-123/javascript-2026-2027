@@ -20,15 +20,38 @@
 
       <section>
         <h2>2. Menuvanje na stil</h2>
-        <p>Na ovoj tekst kje mu ja smenime bojata i goleminata</p>
-        <button>Promeni stil</button>
+        <p id="tekstStil">Na ovoj tekst kje mu ja smenime bojata i goleminata</p>
+        <button id="kopceStil">Promeni stil</button>
       </section>
 
       <section>
         <h2>3. Dodavanje i ostranuvanje na klasa</h2>
-        <p>Lorem ipsum dolor, sit amet consectetur</p>
-        <button>Istakni</button>
-        <button>Otstrani istankuvanje</button>
+        <p id="beleska">Lorem ipsum dolor, sit amet consectetur</p>
+        <button id="kopceIstakni">Istakni</button>
+        <button id="kopceTrgni">Otstrani istankuvanje</button>
+      </section>
+
+      <section>
+        <h2>4. Citanje od pole(input)</h2>
+        <label for="ime">Tvoeto ime:</label>
+        <input id="ime" placeholder="Na primer: Marko" type="text" />
+        <button id="kopcePozdrav">Pozdravi</button>
+        <p id="pozdrav">Pozdravot kje go prika zime tuka</p>
+      </section>
+
+      <section>
+        <h2>5. Brojac</h2>
+        <p>Broj na klikovi: <span id="brojac">0</span></p>
+        <button id="kopceZgolemi">Zgolemi za 1</button>
+        <button id="kopceReset">Pocni od 0</button>
+      </section>
+
+      <section>
+        <h2>6. Prikazuvanje i krienje na element</h2>
+        <button aria-expanded="true" area-control="detail" id="kopceDetail">Skrij objasnuvnje</button>
+        <p id="detail" class="hide">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur natus accusamus atque vero numquam,
+        </p>
       </section>
     </main>
 
