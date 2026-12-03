@@ -109,8 +109,14 @@ kopceLista.addEventListener("click", vcitajKorisnici);
 //? na klik napravi fetch so async/await i ispecati go objektot vo konzola
 //? Vo poleto message kje ja najdesh adresata na fotografijata, postavija vo src vo <img>
 //? ocekuvano po sekoj klik da se vcituva edna slucajno izbrana slika
-// slika = await odgovor.json()
+//? primer payload
+//! {"message":"https://images.dog.ceo/breeds/havanese/00100trportrait_00100_burst20191112123933390_cover.jpg","status":"success"}
+// slikaOdgovor = await odgovor.json()
 // const slika = document.createElement('img')
 // slika.src = linkot od slikata
 // slika.alt = fotografija od kuce
 // slika.classList.add('slika-kuce')
+// fotografijaKuce.append(slika)
+
+//! za domasna da se iskoristi ova api
+//? https://swapi.dev/ - Star Wars API
